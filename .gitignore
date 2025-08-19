@@ -1,0 +1,32 @@
+# Git ignore rules 
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+application.properties
+application-*.properties
+
+# Java / Spring Boot
+/target/
+/build/
+/out/
+/*.iml
+.idea/
+
+# Node / React
+node_modules/
+dist/
+.cache/
+.next/
+coverage/
+
+# Python (if used for scripts)
+/__pycache__/
+/*.pyc
